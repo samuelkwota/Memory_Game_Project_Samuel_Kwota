@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Memory Game — Samuel Kwota</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js" defer></script>
+  <script type="module" src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Memory Game By Kwota</h1>
+      <div class="controls">
+        <label for="size">Pairs:</label>
+        <select id="size">
+          <option value="6">6 pairs (12 cards)</option>
+          <option value="8" selected>8 pairs (16 cards)</option>
+          <option value="10">10 pairs (20 cards)</option>
+        </select>
+        <button id="newGameBtn">New Game</button>
+        <div class="stats">
+          <span id="moves">Moves: 0</span>
+          <span id="time">Time: 0s</span>
+          <span id="best">Best: —</span>
+        </div>
+      </div>
+    </header>
+    <section id="gameArea" class="game-area">
+      <div id="board" class="board"></div>
+    </section>
+    <footer>
+      <p>Built with JavaScript • Uses <a href="https://lodash.com/" target="_blank">Lodash</a> and Animate.css</p>
+    </footer>
+  </main>
+</body>
+</html>
